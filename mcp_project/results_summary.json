@@ -1,0 +1,102 @@
+{
+  "baseline": {
+    "lookup_cve": {
+      "grounded": 6,
+      "blind spot": 2,
+      "wrong version": 1,
+      "true gap": 2
+    },
+    "lookup_cve_v2": {
+      "grounded": 9,
+      "blind spot": 0,
+      "wrong version": 0,
+      "true gap": 2
+    },
+    "summarize_advisories": {
+      "grounded": 9,
+      "blind spot": 0,
+      "wrong version": 0,
+      "true gap": 2
+    }
+  },
+  "extended": {
+    "lookup_cve": {
+      "grounded": 8,
+      "blind spot": 2,
+      "wrong version": 1,
+      "true gap": 0
+    },
+    "lookup_cve_v2": {
+      "grounded": 11,
+      "blind spot": 0,
+      "wrong version": 0,
+      "true gap": 0
+    },
+    "summarize_advisories": {
+      "grounded": 11,
+      "blind spot": 0,
+      "wrong version": 0,
+      "true gap": 0
+    }
+  },
+  "original_kb": {
+    "lookup_cve": {
+      "grounded": 1,
+      "blind spot": 0,
+      "wrong version": 0,
+      "true gap": 2
+    },
+    "lookup_cve_v2": {
+      "grounded": 1,
+      "blind spot": 0,
+      "wrong version": 0,
+      "true gap": 2
+    },
+    "summarize_advisories": {
+      "grounded": 1,
+      "blind spot": 0,
+      "wrong version": 0,
+      "true gap": 2
+    }
+  },
+  "specific_kb": {
+    "lookup_cve": {
+      "grounded": 2,
+      "blind spot": 0,
+      "wrong version": 1,
+      "true gap": 0
+    },
+    "lookup_cve_v2": {
+      "grounded": 3,
+      "blind spot": 0,
+      "wrong version": 0,
+      "true gap": 0
+    },
+    "summarize_advisories": {
+      "grounded": 3,
+      "blind spot": 0,
+      "wrong version": 0,
+      "true gap": 0
+    }
+  },
+  "vague_kb": {
+    "lookup_cve": {
+      "grounded": 2,
+      "blind spot": 0,
+      "wrong version": 1,
+      "true gap": 0
+    },
+    "lookup_cve_v2": {
+      "grounded": 2,
+      "blind spot": 0,
+      "wrong version": 1,
+      "true gap": 0
+    },
+    "summarize_advisories": {
+      "grounded": 2,
+      "blind spot": 0,
+      "wrong version": 1,
+      "true gap": 0
+    }
+  }
+}
