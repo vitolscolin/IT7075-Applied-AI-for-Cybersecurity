@@ -4,7 +4,7 @@ Colin Vitols | IT7075: Applied AI for Cybersecurity | November 10, 2026
 
 [Project folder on GitHub](https://github.com/vitolscolin/IT7075-Applied-AI-for-Cybersecurity/tree/langgraph-alert-triage/langgraph_project)
 
-Video: pending - the required 5-10 minute narrated recording has not yet been supplied.
+[Video: live notebook walkthrough](https://youtu.be/IEJe9kq7WHA?si=eUnhcBfYCLHYZSkI)
 
 ## Concept check
 

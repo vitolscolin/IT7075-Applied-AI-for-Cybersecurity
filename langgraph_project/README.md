@@ -52,7 +52,7 @@ G1 is compared with K2, not K4. Its two context policies are a single combined g
 
 ## Submission status
 
-The report's video link remains pending until a new recording is supplied. An older project's video is not evidence for this project. After recording, rebuild the report with:
+[Watch the recorded notebook walkthrough](https://youtu.be/IEJe9kq7WHA?si=eUnhcBfYCLHYZSkI). The supplied link is included on the report's first page. To update it later, rebuild the report with:
 
 ```bash
 python langgraph_project/build_report.py --video-url "https://your-recording-link"
