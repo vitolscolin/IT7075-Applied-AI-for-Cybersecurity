@@ -1,4 +1,4 @@
-"""Build the five-page report from recorded results; add a real video URL when ready."""
+"""Build the five-page report from recorded results; include the supplied walkthrough URL."""
 import argparse, json
 from pathlib import Path
 from html import escape
@@ -9,7 +9,7 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak, 
 
 ROOT = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser()
-parser.add_argument('--video-url')
+parser.add_argument('--video-url', default='https://youtu.be/b7PLQYCPJaY?si=8BheZMxT1fPA5_qm')
 parser.add_argument('--repo-url', default='https://github.com/vitolscolin/IT7075-Applied-AI-for-Cybersecurity/tree/mcp-server-audit/mcp_project')
 args = parser.parse_args()
 for url in [args.repo_url, args.video_url]:
@@ -34,11 +34,11 @@ def table(phase):
     flow.append(t);flow.append(Spacer(1,12))
 
 title('Auditing an MCP Server')
-para('Colin Vitols | IT7075 Applied AI for Cybersecurity | November 21, 2026','SmallLab')
+para('Colin Vitols | IT7075 Applied AI for Cybersecurity | Updated November 30, 2026','SmallLab')
 para(f'<b>Project folder:</b> <link href="{escape(args.repo_url,quote=True)}" color="#16608a">GitHub: mcp_project on mcp-server-audit</link>','SmallLab')
 if args.video_url: para(f'<b>Narrated video:</b> <link href="{escape(args.video_url,quote=True)}" color="#16608a">Open the recorded walkthrough</link>','SmallLab')
 else: para('<b>Video status:</b> Not yet recorded. This report is a draft pending the student-narrated video link.','SmallLab')
-para('<b>Repository status:</b> The existing repository was public when checked. The required private repository and instructor/TA access still need resolution.','SmallLab')
+para('<b>Repository status:</b> The repository is intentionally public. This differs from the assignment&#39;s private-repository requirement.','SmallLab')
 h('Concept check')
 para('<b>1. Many-to-many integration.</b> With M applications and N tools, separate integrations can require M x N adapters. MCP reduces that integration pattern toward M + N: applications implement a client interface and tool providers expose a standard server interface, although permissions and application-specific logic still require work.')
 para('<b>2. Host, client and server.</b> The host is the application coordinating the user experience and permissions; in this lab it is the notebook environment. Its MCP client maintains a connection to the separate server, which exposes capabilities such as tools and resources [4].')
@@ -88,9 +88,9 @@ para('The cost is additional lifecycle management, asynchronous sessions, serial
 h('Honest limits')
 para('These results concern a handful of invented hosts and a KB I partly authored. They cannot estimate production precision, recall, exploitability, exposure, latency under load, or an LLM agent\'s behavior. The test makes no model calls and performs no real network scan. Setup and source research used internet access; the measurement itself used local data and stdio.')
 para('Banner text omits patch backports, operating system details and configuration. The v2 substring rule still has product-alias, version-boundary and range limitations. Versionless headings remain broad by design. The inherited KB also contains simplifications: the MySQL 5.5 family entry is not proof that 5.5.40 has CVE-2012-2122. Matching the supplied oracle cannot validate that underlying claim.')
-para('Validation includes saved outputs from both lecture practice copies and the project notebook, the expected original baseline, exact own-host section checks, independent severity expectations, invalid-argument handling, and preservation of the precise KB. The optional lecture model demonstration is disabled. AI assistance supported implementation, testing and report drafting; I must review and explain the work in my own recording.')
-h('Remaining submission work')
-para('Record the required 5-10 minute live screen walkthrough with my narration, insert its real URL using build_report.py --video-url, and resolve the private repository plus instructor/TA access requirement. The repository contains a demonstration guide. Neither a narrated recording nor a course-site submission is claimed by this report.')
+para('Validation includes saved outputs from both lecture practice copies and the project notebook, the expected original baseline, exact own-host section checks, independent severity expectations, invalid-argument handling, and preservation of the precise KB. The optional lecture model demonstration is disabled. AI assistance supported implementation, testing and report drafting; The walkthrough is linked on the first page.')
+h('Submission materials')
+para('The project folder and supplied video link appear on the first page. The repository contains the executed notebooks, server, knowledge base, citations and measurement results. The repository remains public by choice; course-site submission is not claimed.')
 h('References')
 para('[1] nginx project. CVE-2021-23017 advisory (2021-05-25). mailman.nginx.org/pipermail/nginx-announce/2021/000300.html<br/>[2] PostgreSQL project. Security version table. postgresql.org/support/security/14/<br/>[3] Course MCP lecture notebooks and project starter in 07_MCP.<br/>[4] Model Context Protocol. Architecture, specification 2025-06-18. modelcontextprotocol.io/specification/2025-06-18/architecture<br/>Full clickable citations and evidence qualifications are in SOURCES.md.','SmallLab')
 

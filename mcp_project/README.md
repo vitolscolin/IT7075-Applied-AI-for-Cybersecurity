@@ -25,19 +25,19 @@ Dependency installation needs internet; measurements do not need a model, API ke
 - `results_mine.csv`: 27 answers (3 services x 3 tools x 3 phases), with raw evidence and verdicts.
 - `results.csv`: 66 answers for the 11 original services across baseline/extended phases.
 - `results_summary.json`: counts consumed by the report builder.
-- `MCP_Report.pdf`: five-page report draft; finalization requires the real video URL.
+- `MCP_Report.pdf`: five-page report with the supplied video link on its first page.
 - `VIDEO_WALKTHROUGH.md`: live demonstration guide.
 
 The vague experiment changes only the nginx 1.18.0 heading in a temporary KB. The final KB is never overwritten. “Grounded” means correct section retrieval; a fixed-status entry is not a vulnerability finding. The summary's evidence is scored with the same four buckets, while severity has a separate oracle. Its agreement with v2 is not independent validation.
 
 ## Submission status
 
-The GitHub repository was verified public on 2026-11-21; the assignment requires private access for the instructor and TA. Their identities/access have not been verified. Do not treat this as a complete submission until repository visibility/access are resolved and you record your own narrated 5-10 minute video.
+The repository remains public by the owner's explicit choice, which differs from the assignment's private-repository requirement. The report now includes the [supplied video walkthrough](https://youtu.be/b7PLQYCPJaY?si=8BheZMxT1fPA5_qm). Video content and duration have not been independently reviewed.
 
-After recording, rebuild the first-page link:
+The report builder retains this video URL by default. To rebuild:
 
 ```bash
-python mcp_project/build_report.py --video-url 'https://your-real-recording-url'
+python mcp_project/build_report.py
 ```
 
 Use `--repo-url` if moving to an approved private repository. Review and explain the code, matching limits and measured results yourself. AI assistance was used for coding, testing and drafting. No video was fabricated and no course-site submission was made.
